@@ -1,6 +1,6 @@
-# React Desktop Environment Wiki
+# webOS Wiki
 
-Welcome to the **React Desktop Environment**! This project brings a desktop-like experience into your web browser using React, WebAssembly, and modern web technologies.
+Welcome to the **webOS**! This project brings a desktop-like experience into your web browser using React, WebAssembly, and modern web technologies.
 
 [Visit the Website](https://htdguide.com)
 
