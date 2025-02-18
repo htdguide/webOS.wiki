@@ -42,8 +42,3 @@ The application is rendered into the DOM element with the ID `root` using `creat
 2. Loading screen appears.
 3. After 1300ms, the loading screen fades out.
 4. Wallpaper and the main application interface are displayed.
-
-### Code Execution
-- **Start Application:**
-  ```bash
-  npm start
