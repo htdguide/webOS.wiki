@@ -22,8 +22,3 @@ The component returns a `div` with the class `loading-screen` containing an `img
 
 ### Usage
 This component is used in `main.jsx` to cover the application interface during loading.
-
-### Code Execution
-- **Start Application:**
-  ```bash
-  npm start
